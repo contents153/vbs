@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 여름성경학교 | #WE WON! 최고의 원(WON)팀!</title>
+    <!-- Tailwind CSS CDN 로드 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter 폰트 설정 -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Font Awesome (아이콘 사용) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        /* 기본 폰트 설정 */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc; /* 밝은 배경 */
+        }
+        /* 축구장/잔디 느낌의 메인 테마 색상 */
+        .theme-primary { background-color: #1e40af; } /* Dark Blue for depth */
+        .theme-secondary { background-color: #10b981; } /* Emerald Green for action */
+        .text-primary { color: #1e40af; }
+        .text-secondary { color: #10b981; }
+        
+        /* 스크롤 시 부드러운 이동 */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* 공통 섹션 스타일링 */
+        section {
+            padding: 4rem 1rem;
+        }
+
+        /* 내비게이션 스타일 */
+        .navbar-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+        }
+
+        /* 카드 그림자 및 모서리 */
+        .card-shadow {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-radius: 1rem;
+        }
+
+        /* 축구공 아이콘 애니메이션 */
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-bounce-custom {
+            animation: bounce 1s infinite;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- 네비게이션 바 (상단 고정) -->
+    <nav class="theme-primary text-white sticky top-0 z-50 navbar-shadow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- 로고/타이틀 -->
+                <a href="#hero" class="text-2xl font-black tracking-wider flex items-center">
+                    <i class="fas fa-trophy mr-2 text-yellow-400"></i>
+                    #WE WON!
+                </a>
+                
+                <!-- 네비게이션 링크 (PC) -->
+                <div class="hidden md:flex space-x-6">
+                    <a href="#overview" class="hover:text-yellow-400 transition duration-300 font-medium">개요</a>
+                    <a href="#lessons" class="hover:text-yellow-400 transition duration-300 font-medium">과별 주제</a>
+                    <a href="#synopsis" class="hover:text-yellow-400 transition duration-300 font-medium">시놉시스</a>
+                    <a href="#activities" class="hover:text-yellow-400 transition duration-300 font-medium">활동 안내</a>
+                    <a href="#design" class="hover:text-yellow-400 transition duration-300 font-medium">디자인</a>
+                </div>
+
+                <!-- 모바일 메뉴 버튼 -->
+                <button id="menu-button" class="md:hidden p-2 rounded-md hover:bg-blue-600 transition duration-300">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- 모바일 메뉴 (숨김) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-blue-700 pb-2">
+            <a href="#overview" class="block px-4 py-2 text-sm hover:bg-blue-600">개요</a>
+            <a href="#lessons" class="block px-4 py-2 text-sm hover:bg-blue-600">과별 주제</a>
+            <a href="#synopsis" class="block px-4 py-2 text-sm hover:bg-blue-600">시놉시스</a>
+            <a href="#activities" class="block px-4 py-2 text-sm hover:bg-blue-600">활동 안내</a>
+            <a href="#design" class="block px-4 py-2 text-sm hover:bg-blue-600">디자인</a>
+        </div>
+    </nav>
+
+    <!-- 1. 메인 히어로 섹션 -->
+    <section id="hero" class="theme-primary text-white pt-24 pb-16 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            
+            <i class="fas fa-futbol text-6xl text-yellow-300 animate-bounce-custom mb-4"></i>
+
+            <h1 class="text-4xl sm:text-6xl font-extrabold mb-4 leading-tight tracking-tight">
+                2026 예꼬클럽 홀리키즈 여름성경학교
+            </h1>
+            <p class="text-xl sm:text-3xl font-bold mb-8">
+                <span class="text-yellow-400">#WE WON!</span> 
+            </p>
+            <p class="text-lg sm:text-xl font-light max-w-4xl mx-auto mb-10">
+                가장 뛰어난 코치이신 **예수 그리스도**와 함께, 팀원 모두가 하나 되어 승리하는 최고의 **원(WON)팀**!
+            </p>
+
+            <!-- 메인 스타디움 이미지 -->
+            <div class="relative w-full max-w-5xl mx-auto rounded-xl overflow-hidden card-shadow">
+                <img src="https://i.imgur.com/JylGhM9.jpeg" onerror="this.onerror=null; this.src='https://placehold.co/1200x675/0e7490/ffffff?text=FC+Victory+Stadium';" alt="" class="w-full h-auto object-cover transition duration-500 hover:scale-[1.01]">
+                <div class="absolute inset-0 bg-black opacity-30"></div>
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <p class="text-white text-3xl sm:text-5xl font-extrabold p-4 rounded-lg border-4 border-white">FC VICTORY</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. 기획 배경 및 핵심 메시지 -->
+    <section id="overview" class="bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-primary text-center mb-12 border-b-4 border-secondary pb-3 inline-block mx-auto">
+                <i class="fas fa-clipboard-list mr-2"></i> 기획 배경: 세상 속의 승리
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <!-- 텍스트 블록 1 -->
+                <div class="space-y-6 p-6 bg-gray-50 rounded-lg card-shadow">
+                    <h3 class="text-2xl font-bold text-gray-800 flex items-center">
+                        <i class="fas fa-globe-americas mr-3 text-secondary"></i> 2026 월드컵, 그리고 팀워크
+                    </h3>
+                    <p class="text-lg leading-relaxed">
+                        2026년은 북중미 월드컵(FIFA 월드컵)이 개최되는 해입니다. 축구는 열 한 명의 선수들이 각자의 **역할**을 수행하고 **조화**를 이뤄 승리하는 대표적인 단체 스포츠입니다. 개인의 기량만큼이나 **뛰어난 팀워크**와 지도자의 **탁월한 전략**이 승패를 가르는 핵심 요소입니다. 
+                    </p>
+                    <p class="text-lg leading-relaxed">
+                        경기장 위 모든 선수단의 **'뚜렷한 목표 의식', '팀워크', '개개인의 기량과 능력'**의 조화는 비단 축구뿐 아니라, **세상과 맞서 싸우며 승리의 삶을 살아가는 모든 기독교인**에게도 동일하게 요청되는 모습입니다.
+                    </p>
+                </div>
+                
+                <!-- 텍스트 블록 2 -->
+                <div class="space-y-6 p-6 bg-gray-50 rounded-lg card-shadow">
+                    <h3 class="text-2xl font-bold text-gray-800 flex items-center">
+                        <i class="fas fa-bullseye mr-3 text-secondary"></i> 하나님의 나라를 향한 사명
+                    </h3>
+                    <p class="text-lg leading-relaxed">
+                        우리는 다음 세대들이 하나님 나라를 향한 분명한 **목표 의식**을 마음에 새기고, 각자가 크리스천으로 철저히 **훈련**받기를 소망합니다. 나아가 교회 공동체를 통해 우리에게 주신 믿음의 동역자들과 **팀워크**를 이뤄내어 예수 그리스도 안에서 **참된 승리**를 이루는 삶이 우리의 사명임을 일깨우고자 합니다.
+                    </p>
+                    <p class="text-lg leading-relaxed font-bold text-primary">
+                        **핵심 메시지:** 크리스천으로서의 훈련과 공동체를 통한 연합은, 세상 속에 복음을 전하고 하나님의 나라를 확장시키는 분명하고 뚜렷한 목표를 이루는 최고의 전략입니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 과별 주제 및 메시지 -->
+    <section id="lessons" class="theme-secondary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white text-center mb-12 border-b-4 border-yellow-300 pb-3 inline-block mx-auto">
+                <i class="fas fa-trophy mr-2"></i> 과별 주제: 승리를 위한 3가지 훈련
+            </h2>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- 1과 -->
+                <div class="bg-white text-gray-800 p-6 card-shadow text-center">
+                    <div class="text-4xl mb-4 text-primary font-extrabold">1과</div>
+                    <h3 class="text-2xl font-bold mb-3 text-secondary">훈련과 절제</h3>
+                    <p class="text-sm font-medium mb-4">(Training and Discipline)</p>
+                    <p class="mb-4 text-lg font-semibold">각자 훈련을 통해 하나님의 최고의 선수가 되자!</p>
+                    <p class="text-gray-600 mb-4">성경에서 훈련과 절제는 단순히 고통을 참는 것이 아니라, **더 높은 소명과 거룩한 목표**를 위해 자신을 준비시키고 구별하는 과정입니다. (본문: 다니엘)</p>
+                    <p class="text-sm italic text-primary font-bold">궁극적인 훈련: 아버지의 뜻에 완전한 순종을 보여주신 **예수 그리스도**</p>
+                    <div class="mt-4 border-t pt-3">
+                        <span class="text-sm font-bold">주제 활동:</span> 최고의 루틴 (웜업/데일리 루틴)
+                    </div>
+                </div>
+
+                <!-- 2과 -->
+                <div class="bg-white text-gray-800 p-6 card-shadow text-center">
+                    <div class="text-4xl mb-4 text-primary font-extrabold">2과</div>
+                    <h3 class="text-2xl font-bold mb-3 text-secondary">최고의 전략</h3>
+                    <p class="text-sm font-medium mb-4">(Ultimate Strategy)</p>
+                    <p class="mb-4 text-lg font-semibold">지혜로운 코치이신 예수님과 함께 최종 목표를 향해 힘껏 달려가자!</p>
+                    <p class="text-gray-600 mb-4">다윗이 골리앗 앞에서 비대칭 전략을 선택했듯, **세상의 힘이 아닌 지혜**로 약점을 파고드는 전략이 필요합니다. (본문: 다윗)</p>
+                    <p class="text-sm italic text-primary font-bold">궁극적인 전략: 사랑과 희생으로 죄와 죽음을 이긴 **예수 그리스도의 '십자가 전략'**</p>
+                    <div class="mt-4 border-t pt-3">
+                        <span class="text-sm font-bold">주제 활동:</span> 플랜 A/플랜 B (티칭 포인트)
+                    </div>
+                </div>
+
+                <!-- 3과 -->
+                <div class="bg-white text-gray-800 p-6 card-shadow text-center">
+                    <div class="text-4xl mb-4 text-primary font-extrabold">3과</div>
+                    <h3 class="text-2xl font-bold mb-3 text-secondary">연합과 승리</h3>
+                    <p class="text-sm font-medium mb-4">(Unity and Victory)</p>
+                    <p class="mb-4 text-lg font-semibold">우리가 믿음으로 하나 될 때, 우리는 반드시 승리한다!</p>
+                    <p class="text-gray-600 mb-4">여리고 성 전투(여호수아)와 성벽 재건(느헤미야)이 보여주듯, **하나님의 방법에 대한 신뢰와 온 백성의 일치된 행동**이 기적을 만듭니다.</p>
+                    <p class="text-sm italic text-primary font-bold">궁극적인 연합: 모든 믿는 자를 하나로 묶어 세상을 이기는 공동체, **그리스도의 몸된 교회**</p>
+                    <div class="mt-4 border-t pt-3">
+                        <span class="text-sm font-bold">주제 활동:</span> 인저리 타임 (모든 경우의 수)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 시놉시스 (스토리텔링) -->
+    <section id="synopsis" class="bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-primary text-center mb-12 border-b-4 border-secondary pb-3 inline-block mx-auto">
+                <i class="fas fa-book-open mr-2"></i> 시놉시스: FC글로리의 승리 드라마
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <!-- 이미지: 락커룸 (전술 회의) -->
+                <div class="rounded-xl overflow-hidden card-shadow">
+                    <img src="https://i.imgur.com/lpgfyKz.jpeg" onerror="this.onerror=null; this.src='https://placehold.co/800x600/1f2937/ffffff?text=Locker+Room+Strategy';" alt="" class="w-full h-auto object-cover">
+                </div>
+                
+                <!-- 스토리 텍스트 -->
+                <div class="space-y-8">
+                    <!-- 1. 뜻밖의 영입 -->
+                    <div class="border-l-4 border-secondary pl-4">
+                        <h3 class="text-2xl font-bold mb-2 text-gray-800">1. 뜻밖의 영입 (훈련과 절제)</h3>
+                        <p class="text-lg text-gray-600">
+                            홀리원(Holywon)리그 최종 승리까지 단 3경기. 과거 세속적인 성공만을 쫓던 선수 **A**가 특별한 경험 후 **FC글로리**로 이적합니다. 동료들은 그를 의심하지만, 코치 **J.C**는 우리의 승리를 위해 꼭 필요한 사람이라며 그를 든든하게 지원합니다. A는 과거를 청산하고 새로운 각오로 훈련에 임합니다.
+                        </p>
+                    </div>
+
+                    <!-- 2. 최고의 전략 -->
+                    <div class="border-l-4 border-secondary pl-4">
+                        <h3 class="text-2xl font-bold mb-2 text-gray-800">2. 최고의 전략 (최고의 전략)</h3>
+                        <p class="text-lg text-gray-600">
+                            FC글로리에는 뛰어난 재능에도 불구하고 결정력이 부족한 **B**가 고민입니다. J.C 코치는 새로 이적한 A에게 **'폴스 나인'** 전술을 요청합니다. 최고의 스트라이커였던 A가 중원 지휘관이 되어 B의 잠재력을 끌어올리는 조력자 역할(사랑과 희생의 전략)을 수행합니다. 마침내 B는 준결승전에서 결승골을 터뜨립니다.
+                        </p>
+                    </div>
+                    
+                    <!-- 3. 마지막까지 우리는 하나! -->
+                    <div class="border-l-4 border-secondary pl-4">
+                        <h3 class="text-2xl font-bold mb-2 text-gray-800">3. 마지막까지 우리는 하나! (연합과 승리)</h3>
+                        <p class="text-lg text-gray-600">
+                            결승전 막바지, 핵심 선수 C가 반칙으로 쓰러집니다. 이때 J.C 코치는 남들이 보지 않을 때에도 최선을 다해 노력했던 후보 선수 **G**에게 기회를 줍니다. 출전 기회를 잡은 G는 종료 직전 결정적인 수비와 패스로 팀의 승리를 이끌어냅니다. 모두가 각자의 역할을 수행하여 함께 이뤄낸 **최고의 WON팀** 승리에 기뻐합니다!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. 주제 활동 안내 -->
+    <section id="activities" class="bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-primary text-center mb-12 border-b-4 border-secondary pb-3 inline-block mx-auto">
+                <i class="fas fa-clipboard-check mr-2"></i> 축구 규칙을 응용한 주제 활동
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- 활동 1: 최고의 루틴 (1과) -->
+                <div class="bg-white p-6 card-shadow flex flex-col items-center text-center">
+                    <i class="fas fa-running text-5xl text-secondary mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">최고의 루틴 (훈련)</h3>
+                    <p class="text-gray-600 mb-4">
+                        말씀 암송, 찬양, 예배 훈련 등 기독교인의 기본 훈련을 축구의 웜업, 달리기, 패스 동작에 응용하여 **데일리 루틴**을 완성합니다. 성공한 팀에게는 승점 3점!
+                    </p>
+                    <div class="mt-auto">
+                        <img src="https://i.imgur.com/FdV3pTO.png" onerror="this.onerror=null; this.src='https://placehold.co/300x200/4c4d93/ffffff?text=Soccer+Ball+Origami';" alt="" class="w-full h-auto rounded-lg">
+                    </div>
+                </div>
+
+                <!-- 활동 2: 플랜 A/플랜 B (2과) -->
+                <div class="bg-white p-6 card-shadow flex flex-col items-center text-center">
+                    <i class="fas fa-brain text-5xl text-secondary mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">플랜 A/플랜 B (전략)</h3>
+                    <p class="text-gray-600 mb-4">
+                        상성이 존재하는 보드게임 형식으로 진행됩니다. 계획이 실패했을 때 **'예수님의 코치(도움 카드)'**를 통해 어려움을 극복하는 게임입니다. 손가락 축구 게임이나 전술 맵을 활용합니다.
+                    </p>
+                    <div class="mt-auto">
+                        <img src="https://i.imgur.com/Y6LiUXr.png" onerror="this.onerror=null; this.src='https://placehold.co/300x200/934c4c/ffffff?text=Finger+Soccer+Field';" alt="" class="w-full h-auto rounded-lg">
+                    </div>
+                </div>
+
+                <!-- 활동 3: 인저리 타임 (3과) -->
+                <div class="bg-white p-6 card-shadow flex flex-col items-center text-center">
+                    <i class="fas fa-hand-holding-medical text-5xl text-secondary mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">인저리 타임 (연합)</h3>
+                    <p class="text-gray-600 mb-4">
+                        팀원 중 한 명(또는 상징물)이 부상을 당한 상황을 가정하고, 여러 장애물을 피해 결승점까지 안전하게 이동하는 릴레이 게임입니다. 장애물 통과 시 성경 암송 등 활동을 배치하여 **공동체의 단결**을 경험합니다.
+                    </p>
+                    <div class="mt-auto">
+                        <img src="https://i.imgur.com/GgKY3AM.png" onerror="this.onerror=null; this.src='https://placehold.co/300x200/4c9391/ffffff?text=Tactical+Board';" alt="" class="w-full h-auto rounded-lg">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 벌칙/보상 안내 -->
+            <div class="mt-12 text-center p-6 bg-yellow-100 border-l-4 border-yellow-500 rounded-lg">
+                <p class="text-xl font-bold text-gray-800"><i class="fas fa-bell mr-2 text-yellow-500"></i> 벌칙 및 보상 시스템</p>
+                <p class="mt-2 text-lg text-gray-600">
+                    축구의 **옐로우/레드 카드**를 응용한 규칙 위반자 벌칙과 더불어, 각 활동별 우수 팀에게 **TOM (Team of Match)**과 함께 승점을 부여하여 경쟁과 성취감을 높입니다.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. 디자인 및 캐릭터 소개 -->
+    <section id="design" class="bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-primary text-center mb-12 border-b-4 border-secondary pb-3 inline-block mx-auto">
+                <i class="fas fa-palette mr-2"></i> FC 빅토리 디자인 요소
+            </h2>
+
+            <!-- 캐릭터 소개 -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold text-center mb-6 text-gray-800 flex items-center justify-center">
+                    <i class="fas fa-user-friends mr-3 text-secondary"></i> 주요 캐릭터 소개
+                </h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <!-- 남아 선수 -->
+                    <div class="p-4 bg-gray-50 rounded-xl card-shadow text-center">
+                        <img src="https://i.imgur.com/TCyWVjN.png" onerror="this.onerror=null; this.src='https://placehold.co/200x200/3b82f6/ffffff?text=Boy+Player';" alt="" class="w-full h-auto mx-auto mb-3 object-contain">
+                        <p class="font-bold text-lg text-primary">남아 선수</p>
+                        <p class="text-sm text-gray-500">미래의 챔피언</p>
+                    </div>
+                    <!-- 여아 선수 -->
+                    <div class="p-4 bg-gray-50 rounded-xl card-shadow text-center">
+                        <img src="https://i.imgur.com/OssulYe.png" onerror="this.onerror=null; this.src='https://placehold.co/200x200/ec4899/ffffff?text=Girl+Player';" alt="" class="w-full h-auto mx-auto mb-3 object-contain">
+                        <p class="font-bold text-lg text-primary">여아 선수</p>
+                        <p class="text-sm text-gray-500">열정적인 스트라이커</p>
+                    </div>
+                    <!-- 코치 (J.C) -->
+                    <div class="p-4 bg-gray-50 rounded-xl card-shadow text-center border-4 border-yellow-400">
+                        <img src="https://i.imgur.com/iD4sNm1.png" onerror="this.onerror=null; this.src='https://placehold.co/200x200/f59e0b/ffffff?text=J.C+Coach';" alt="" class="w-full h-auto mx-auto mb-3 object-contain">
+                        <p class="font-bold text-lg text-red-600">J.C 코치</p>
+                        <p class="text-sm text-gray-500 font-bold">최고의 코치 (가슴에 J.C 이니셜)</p>
+                    </div>
+                    <!-- 서포터즈 -->
+                    <div class="p-4 bg-gray-50 rounded-xl card-shadow text-center">
+                        <img src="https://i.imgur.com/9Otbp6Q.png" onerror="this.onerror=null; this.src='https://placehold.co/200x200/10b981/ffffff?text=Supporter';" alt="" class="w-full h-auto mx-auto mb-3 object-contain">
+                        <p class="font-bold text-lg text-primary">서포터즈</p>
+                        <p class="text-sm text-gray-500">응원의 힘</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 배경 디자인 -->
+            <div>
+                <h3 class="text-2xl font-bold text-center mb-6 text-gray-800 flex items-center justify-center">
+                    <i class="fas fa-city mr-3 text-secondary"></i> 배경 및 주요 공간
+                </h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- 클럽 하우스 -->
+                    <div class="rounded-xl overflow-hidden card-shadow">
+                        <img src="https://i.imgur.com/BQgd544.jpeg" onerror="this.onerror=null; this.src='https://placehold.co/800x450/371f4d/ffffff?text=Club+House';" alt="" class="w-full h-auto object-cover">
+                        <div class="p-4 bg-gray-50 text-center font-semibold text-lg">클럽 하우스 (FC글로리의 보금자리)</div>
+                    </div>
+                    <!-- 전술 회의 -->
+                    <div class="rounded-xl overflow-hidden card-shadow">
+                        <img src="https://i.imgur.com/lpgfyKz.jpeg" onerror="this.onerror=null; this.src='https://placehold.co/800x450/4d371f/ffffff?text=Strategy+Meeting';" alt="" class="w-full h-auto object-cover">
+                        <div class="p-4 bg-gray-50 text-center font-semibold text-lg">락커룸 (승리를 위한 전술 회의)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="theme-primary text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-2xl font-bold mb-4">문의 및 소통</h3>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center md:space-x-12 space-y-4 md:space-y-0 mb-6">
+                <!-- 문의 전화 -->
+                <div class="text-lg flex items-center">
+                    <i class="fas fa-phone-alt mr-2 text-yellow-400"></i>
+                    문의: 팻머스 02-541-3793
+                </div>
+
+                <!-- 소셜 미디어 링크 (아이콘) -->
+                <div class="flex space-x-6 text-3xl">
+                    <a href="#" target="_blank" class="hover:text-yellow-400 transition duration-300" title="카카오톡">
+                        <i class="fas fa-comment text-yellow-400"></i>
+                    </a>
+                    <a href="#" target="_blank" class="hover:text-yellow-400 transition duration-300" title="블로그">
+                        <i class="fab fa-blogger"></i>
+                    </a>
+                    <a href="#" target="_blank" class="hover:text-yellow-400 transition duration-300" title="유튜브">
+                        <i class="fab fa-youtube text-red-600"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <p class="text-sm mt-4 text-blue-300">&copy; 2026 예꼬클럽 홀리키즈 여름성경학교. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu Toggle -->
+    <script>
+        document.getElementById('menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 모바일 메뉴에서 링크 클릭 시 메뉴 닫기
+        document.querySelectorAll('#mobile-menu a').forEach(item => {
+            item.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
